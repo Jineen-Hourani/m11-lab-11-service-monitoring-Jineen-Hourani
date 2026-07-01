@@ -115,3 +115,8 @@ Open a PR within your fork. The PR description must include:
 This repository is provided for educational use only. See [LICENSE](LICENSE) for terms.
 
 You may clone and modify this repository for personal learning and practice, and reference code you wrote here in your professional portfolio. Redistribution outside this course is not permitted.
+
+
+## Observability
+
+This project implements an observability layer using three core Prometheus metrics: `requests_total` (a Counter capturing total request volume split by path and status), `request_latency_seconds` (a Histogram tracking the elapsed request time utilizing default Prometheus latency buckets), and `inflight_requests` (a Gauge monitoring concurrent execution load). The default histogram buckets provide an excellent out-of-the-box distribution analysis for standard operational endpoints. You can easily scrape and view these exposed metrics in their raw text format by querying the live `/metrics` endpoint.
